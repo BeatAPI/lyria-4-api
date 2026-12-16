@@ -1,0 +1,38 @@
+"""BeatAPI Lyria 4 Python client package."""
+from .client import (
+    BASE_URL,
+    DEFAULT_MODEL,
+    ENDPOINT,
+    LYRIA_4_ACTIONS,
+    LYRIA_3_ACTIONS,
+    LYRIA_MODELS,
+    cover_song,
+    create_task,
+    extend_song,
+    extract_track_summary,
+    generate_lyrics,
+    generate_song,
+    replace_section,
+    upload_instrumental,
+    validate_lyria_payload,
+    wait_for_task,
+)
+
+__all__ = [
+    "BASE_URL",
+    "DEFAULT_MODEL",
+    "ENDPOINT",
+    "LYRIA_4_ACTIONS",
+    "LYRIA_3_ACTIONS",
+    "LYRIA_MODELS",
+    "cover_song",
+    "create_task",
+    "extend_song",
+    "extract_track_summary",
+    "generate_lyrics",
+    "generate_song",
+    "replace_section",
+    "upload_instrumental",
+    "validate_lyria_payload",
+    "wait_for_task",
+]
