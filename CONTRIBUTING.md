@@ -3,7 +3,7 @@
 Thanks for contributing to `BeatAPI/lyria-4-api`.
 
 1. Keep the Python, Node.js, TypeScript, and cURL clients zero-dependency.
-2. Match the live BeatAPI Audio API contract at https://docs.beatapi.io/audio-api/lyria.
+2. Match the live BeatAPI Audio API contract at https://beatapi.io/docs/audio-api/lyria.
 3. Run the local verification checks before opening a PR:
    ```bash
    python3 -m unittest discover -s tests -v
