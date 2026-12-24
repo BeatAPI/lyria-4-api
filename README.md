@@ -48,7 +48,7 @@ flowchart LR
 | `upload` | **$0.01** | — | **Lyria 4 exclusive:** `audio_url` (public HTTPS instrumental only, no vocals yet) |
 | `lyrics` | **$0.02** | $0.02 | `prompt` (≤ 3,000 chars) → returns `{lyrics, style}` with no audio |
 
-See full live pricing at [beatapi.io/pricing](https://beatapi.io/pricing) and the Audio API contract at [docs.beatapi.io/audio-api/lyria](https://beatapi.io/docs/audio-api/lyria).
+See full live pricing at [beatapi.io/pricing](https://beatapi.io/pricing) and the Audio API contract at [beatapi.io/docs/audio-api/lyria](https://beatapi.io/docs/audio-api/lyria).
 
 ## Quickstart
 
@@ -126,7 +126,7 @@ node scripts/estimate-cost.mjs --model lyria-4 --lyrics 1 --generate 2 --cover 1
 - **MCP Server (Claude / Cursor / Windsurf):** [`BeatAPI/lyria-4-mcp`](https://github.com/BeatAPI/lyria-4-mcp) · Hosted MCP: [beatapi.io/mcp](https://beatapi.io/mcp)
 - **n8n Community Node + Native HTTP Workflow:** [`BeatAPI/n8n-nodes-lyria-4`](https://github.com/BeatAPI/n8n-nodes-lyria-4)
 - **Curated Lyria 4 Music Prompt Library & Dataset:** [`BeatAPI/awesome-lyria-4-prompts`](https://github.com/BeatAPI/awesome-lyria-4-prompts)
-- **Official Product & Docs:** [beatapi.io/lyria-api](https://beatapi.io/lyria-api) · [docs.beatapi.io/audio-api](https://beatapi.io/docs/audio-api)
+- **Official Product & Docs:** [beatapi.io/lyria-api](https://beatapi.io/lyria-api) · [beatapi.io/docs/audio-api](https://beatapi.io/docs/audio-api)
 
 ## License
 
