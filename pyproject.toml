@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatapi-lyria-4"
+version = "0.1.0"
+description = "Lyria 4 API Python client via BeatAPI for AI audio and music generation with one BEATAPI_API_KEY."
+readme = "PYPI_README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "BeatAPI", email = "eric@beatapi.io" }]
+keywords = [
+    "beatapi",
+    "lyria-4",
+    "lyria-api",
+    "ai-music-api",
+    "audio-generation",
+    "music-generation",
+    "text-to-audio",
+    "python-client",
+    "api-wrapper",
+]
+
+[project.urls]
+Homepage = "https://beatapi.io/lyria-api"
+Pricing = "https://beatapi.io/pricing"
+Documentation = "https://beatapi.io/docs/audio-api/lyria"
+Repository = "https://github.com/BeatAPI/lyria-4-api"
+Issues = "https://github.com/BeatAPI/lyria-4-api/issues"
+
+[project.scripts]
+beatapi-lyria-4 = "beatapi_lyria_4.cli:main"
+
+[tool.setuptools]
+packages = ["beatapi_lyria_4"]
+package-dir = { beatapi_lyria_4 = "python" }
